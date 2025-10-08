@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections | NexShop</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">NexShop</a>
+            </div>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item category-link">
+                        <a href="#" class="nav-link">Categories <i class="fas fa-chevron-down"></i></a>
+                        <div class="mega-menu">
+                            <div class="mega-menu-content">
+                                <div class="mega-menu-col">
+                                    <h4>Electronics</h4>
+                                    <a href="product-listing.html?category=phones">Smartphones</a>
+                                    <a href="product-listing.html?category=laptops">Laptops</a>
+                                    <a href="product-listing.html?category=tablets">Tablets</a>
+                                    <a href="product-listing.html?category=accessories">Accessories</a>
+                                </div>
+                                <div class="mega-menu-col">
+                                    <h4>Fashion</h4>
+                                    <a href="product-listing.html?category=men">Men's Fashion</a>
+                                    <a href="product-listing.html?category=women">Women's Fashion</a>
+                                    <a href="product-listing.html?category=shoes">Shoes</a>
+                                    <a href="product-listing.html?category=watches">Watches</a>
+                                </div>
+                                <div class="mega-menu-col">
+                                    <h4>Home & Kitchen</h4>
+                                    <a href="product-listing.html?category=furniture">Furniture</a>
+                                    <a href="product-listing.html?category=appliances">Appliances</a>
+                                    <a href="product-listing.html?category=decor">Home Decor</a>
+                                    <a href="product-listing.html?category=kitchen">Kitchenware</a>
+                                </div>
+                                <div class="mega-menu-col">
+                                    <h4>Beauty & Health</h4>
+                                    <a href="product-listing.html?category=skincare">Skincare</a>
+                                    <a href="product-listing.html?category=makeup">Makeup</a>
+                                    <a href="product-listing.html?category=hair">Hair Care</a>
+                                    <a href="product-listing.html?category=health">Health</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href="collections.html" class="nav-link active">Collections</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Deals</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">About</a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Search products...">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                
+                <div class="user-actions">
+                    <a href="#" class="user-icon"><i class="far fa-user"></i></a>
+                    <button class="cart-icon" id="cartButton">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Collections Hero -->
+    <section class="collections-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Our Collections</h1>
+                <p>Discover curated collections of premium products handpicked by our experts</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Grid -->
+    <section class="collections-section section">
+        <div class="container">
+            <div class="collections-grid">
+                <!-- Summer Collection -->
+                <div class="collection-card large">
+                    <div class="collection-image">
+                        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?ixlib=rb-4.0.1&auto=format&fit=crop&w=800&q=80" alt="Summer Collection">
+                        <div class="collection-overlay">
+                            <div class="collection-content">
+                                <span class="collection-badge">New</span>
+                                <h2>Summer Essentials</h2>
+                                <p>Light, breezy, and perfect for the season. Discover our summer collection featuring the latest trends in fashion and lifestyle.</p>
+                                <a href="product-listing.html?collection=summer" class="btn btn-light">Explore Collection</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tech Innovations -->
+                <div class="collection-card">
+                    <div class="collection-image">
+                        <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?ixlib=rb-4.0.1&auto=format&fit=crop&w=500&q=80" alt="Tech Collection">
+                        <div class="collection-overlay">
+                            <div class="collection-content">
+                                <span class="collection-badge">Popular</span>
+                                <h3>Tech Innovations</h3>
+                                <p>Latest gadgets and smart devices</p>
+                                <a href="product-listing.html?collection=tech" class="btn btn-light">Shop Now</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Home Comfort -->
+                <div class="collection-card">
+                    <div class="collection-image">
+                        <img src="https://images.unsplash.com/photo-1556020685-ae41abfc9365?ixlib=rb-4.0.1&auto=format&fit=crop&w=500&q=80" alt="Home Collection">
+                        <div class="collection-overlay">
+                            <div class="collection-content">
+                                <h3>Home Comfort</h3>
+                                <p>Transform your living space</p>
+                                <a href="product-listing.html?collection=home" class="btn btn-light">Discover</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beauty Essentials -->
+                <div class="collection-card">
+                    <div class="collection-image">
+                        <img src="https://images.unsplash.com/photo-1595342005182-7b8bdfc5abd8?ixlib=rb-4.0.1&auto=format&fit=crop&w=500&q=80" alt="Beauty Collection">
+                        <div class="collection-overlay">
+                            <div class="collection-content">
+                                <span class="collection-badge">Trending</span>
+                                <h3>Beauty Essentials</h3>
+                                <p>Glow up with premium skincare</p>
+                                <a href="product-listing.html?collection=beauty" class="btn btn-light">Shop Beauty</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fitness & Wellness -->
+                <div class="collection-card">
+                    <div class="collection-image">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.1&auto=format&fit=crop&w=500&q=80" alt="Fitness Collection">
+                        <div class="collection-overlay">
+                            <div class="collection-content">
+                                <h3>Fitness & Wellness</h3>
+                                <p>Achieve your health goals</p>
+                                <a href="product-listing.html?collection=fitness" class="btn btn-light">Get Fit</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Collections -->
+    <section class="featured-collections section">
+        <div class="container">
+            <h2 class="section-title">Featured Collections</h2>
+            
+            <div class="featured-grid">
+                <div class="featured-item">
+                    <div class="featured-image">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.1&auto=format&fit=crop&w=400&q=80" alt="Premium Collection">
+                    </div>
+                    <div class="featured-content">
+                        <h3>Premium Collection</h3>
+                        <p>Luxury items for the discerning customer. Experience the finest quality and craftsmanship.</p>
+                        <div class="featured-stats">
+                            <span><i class="fas fa-star"></i> 4.9 Rating</span>
+                            <span><i class="fas fa-box"></i> 150+ Items</span>
+                        </div>
+                        <a href="product-listing.html?collection=premium" class="btn btn-primary">View Collection</a>
+                    </div>
+                </div>
+
+                <div class="featured-item">
+                    <div class="featured-image">
+                        <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.1&auto=format&fit=crop&w=400&q=80" alt="Eco-Friendly Collection">
+                    </div>
+                    <div class="featured-content">
+                        <h3>Eco-Friendly</h3>
+                        <p>Sustainable products that care for you and the environment. Make a positive impact with every purchase.</p>
+                        <div class="featured-stats">
+                            <span><i class="fas fa-leaf"></i> 100% Sustainable</span>
+                            <span><i class="fas fa-recycle"></i> Eco-Certified</span>
+                        </div>
+                        <a href="product-listing.html?collection=eco" class="btn btn-primary">Shop Eco</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated</h2>
+                <p>Be the first to know about new collections and exclusive offers.</p>
+                
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>NexShop</h3>
+                    <p>We offer the best products at the most competitive prices with exceptional customer service.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="product-listing.html?category=electronics">Electronics</a></li>
+                        <li><a href="product-listing.html?category=fashion">Fashion</a></li>
+                        <li><a href="product-listing.html?category=home">Home & Kitchen</a></li>
+                        <li><a href="product-listing.html?category=beauty">Beauty</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Commerce St, New York, NY</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> support@nexshop.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 NexShop. All rights reserved.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-apple-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" id="closeCart"><i class="fas fa-times"></i></button>
+        </div>
+        
+        <div class="cart-items">
+            <!-- Cart items will be loaded via JavaScript -->
+        </div>
+        
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-price">$0.00</span>
+            </div>
+            <a href="checkout.html" class="btn btn-primary btn-checkout">Proceed to Checkout</a>
+        </div>
+    </div>
+    
+    <div class="overlay" id="overlay"></div>
+<!-- 
+    <script src="script.js"></script>
+    <script src="collections.js"></script> -->
+</body>
+</html>

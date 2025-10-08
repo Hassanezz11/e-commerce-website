@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | NexShop</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">NexShop</a>
+            </div>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item category-link">
+                        <a href="#" class="nav-link">Categories <i class="fas fa-chevron-down"></i></a>
+                        <div class="mega-menu">
+                            <div class="mega-menu-content">
+                                <div class="mega-menu-col">
+                                    <h4>Electronics</h4>
+                                    <a href="product-listing.html?category=phones">Smartphones</a>
+                                    <a href="product-listing.html?category=laptops">Laptops</a>
+                                    <a href="product-listing.html?category=tablets">Tablets</a>
+                                    <a href="product-listing.html?category=accessories">Accessories</a>
+                                </div>
+                                <div class="mega-menu-col">
+                                    <h4>Fashion</h4>
+                                    <a href="product-listing.html?category=men">Men's Fashion</a>
+                                    <a href="product-listing.html?category=women">Women's Fashion</a>
+                                    <a href="product-listing.html?category=shoes">Shoes</a>
+                                    <a href="product-listing.html?category=watches">Watches</a>
+                                </div>
+                                <div class="mega-menu-col">
+                                    <h4>Home & Kitchen</h4>
+                                    <a href="product-listing.html?category=furniture">Furniture</a>
+                                    <a href="product-listing.html?category=appliances">Appliances</a>
+                                    <a href="product-listing.html?category=decor">Home Decor</a>
+                                    <a href="product-listing.html?category=kitchen">Kitchenware</a>
+                                </div>
+                                <div class="mega-menu-col">
+                                    <h4>Beauty & Health</h4>
+                                    <a href="product-listing.html?category=skincare">Skincare</a>
+                                    <a href="product-listing.html?category=makeup">Makeup</a>
+                                    <a href="product-listing.html?category=hair">Hair Care</a>
+                                    <a href="product-listing.html?category=health">Health</a>
+                                </div>
+                                <div class="mega-menu-col">
+                                    <h4>Vehicles & Properties</h4>
+                                    <a href="product-listing.html?category=cars">Cars</a>
+                                    <a href="product-listing.html?category=motorcycles">Motorcycles</a>
+                                    <a href="product-listing.html?category=properties">Properties</a>
+                                    <a href="product-listing.html?category=land">Land</a>
+                                </div>
+                                <div class="mega-menu-col">
+                                    <h4>Education</h4>
+                                    <a href="product-listing.html?category=courses">Online Courses</a>
+                                    <a href="product-listing.html?category=tutorials">Video Tutorials</a>
+                                    <a href="product-listing.html?category=ebooks">E-books</a>
+                                    <a href="product-listing.html?category=webinars">Webinars</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href="collections.html" class="nav-link">Collections</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Deals</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">About</a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Search products..." id="searchInput">
+                    <button class="search-btn" id="searchBtn"><i class="fas fa-search"></i></button>
+                </div>
+                
+                <div class="user-actions">
+                    <a href="#" class="user-icon"><i class="far fa-user"></i></a>
+                    <button class="cart-icon" id="cartButton">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Product Listing Content -->
+    <main class="product-listing-page">
+        <div class="container">
+            <div class="page-header">
+                <h1 id="pageTitle">All Products</h1>
+                <nav class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <span id="breadcrumbCategory">Products</span>
+                </nav>
+            </div>
+
+            <div class="listing-content">
+                <!-- Filters Sidebar -->
+                <aside class="filters-sidebar">
+                    <div class="filter-section">
+                        <h3>Categories</h3>
+                        <div class="filter-group">
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="electronics">
+                                <span class="checkmark"></span>
+                                Electronics (45)
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="fashion">
+                                <span class="checkmark"></span>
+                                Fashion (32)
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="cars">
+                                <span class="checkmark"></span>
+                                Vehicles (18)
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="properties">
+                                <span class="checkmark"></span>
+                                Properties (12)
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="courses">
+                                <span class="checkmark"></span>
+                                Courses (25)
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="category" value="home">
+                                <span class="checkmark"></span>
+                                Home & Kitchen (28)
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="filter-section">
+                        <h3>Price Range</h3>
+                        <div class="price-range">
+                            <input type="range" id="priceRange" min="0" max="500" value="500">
+                            <div class="price-labels">
+                                <span>$0</span>
+                                <span id="maxPrice">$500</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="filter-section">
+                        <h3>Brand</h3>
+                        <div class="filter-group">
+                            <label class="filter-option">
+                                <input type="checkbox" name="brand" value="apple">
+                                <span class="checkmark"></span>
+                                Apple (12)
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="brand" value="samsung">
+                                <span class="checkmark"></span>
+                                Samsung (8)
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="brand" value="bmw">
+                                <span class="checkmark"></span>
+                                BMW (6)
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="brand" value="tesla">
+                                <span class="checkmark"></span>
+                                Tesla (4)
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="brand" value="education">
+                                <span class="checkmark"></span>
+                                Education (15)
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="filter-section">
+                        <h3>Rating</h3>
+                        <div class="filter-group">
+                            <label class="filter-option">
+                                <input type="checkbox" name="rating" value="5">
+                                <span class="checkmark"></span>
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                (5)
+                            </label>
+                            <label class="filter-option">
+                                <input type="checkbox" name="rating" value="4">
+                                <span class="checkmark"></span>
+                                <div class="rating-stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                & Up (18)
+                            </label>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-secondary clear-filters" id="clearFilters">Clear All Filters</button>
+                </aside>
+
+                <!-- Products Section -->
+                <div class="products-section">
+                    <div class="products-header">
+                        <div class="results-info">
+                            <span id="resultsCount">Showing 1-12 of 24 results</span>
+                        </div>
+                        
+                        <div class="sort-controls">
+                            <select id="sortSelect">
+                                <option value="default">Sort by: Default</option>
+                                <option value="price-low">Price: Low to High</option>
+                                <option value="price-high">Price: High to Low</option>
+                                <option value="rating">Rating</option>
+                                <option value="newest">Newest First</option>
+                                <option value="popular">Most Popular</option>
+                            </select>
+                            
+                            <div class="view-toggle">
+                                <button class="view-btn active" data-view="grid">
+                                    <i class="fas fa-th"></i>
+                                </button>
+                                <button class="view-btn" data-view="list">
+                                    <i class="fas fa-list"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Added static product grid with sample products -->
+                    <div class="products-grid" id="productsGrid">
+                        <div class="product-card">
+                            <span class="product-badge">Sale</span>
+                            <div class="product-img">
+                                <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.1&auto=format&fit=crop&w=400&q=80" alt="Wireless Bluetooth Headphones">
+                                <div class="product-actions">
+                                    <button class="action-btn wishlist-btn" title="Add to wishlist">
+                                        <i class="far fa-heart"></i>
+                                    </button>
+                                    <button class="action-btn quick-view-btn" title="Quick view">
+                                        <i class="far fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn add-to-cart-btn" title="Add to cart">
+                                        <i class="fas fa-shopping-cart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-category">Electronics</div>
+                                <h3 class="product-title">
+                                    <a href="product-detail.html">Wireless Bluetooth Headphones</a>
+                                </h3>
+                                <div class="product-rating">
+                                    <div class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span class="rating-count">(125)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$89.99</span>
+                                    <span class="old-price">$129.99</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <span class="product-badge">New</span>
+                            <div class="product-img">
+                                <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?ixlib=rb-4.0.1&auto=format&fit=crop&w=400&q=80" alt="BMW 3 Series 2023">
+                                <div class="product-actions">
+                                    <button class="action-btn wishlist-btn" title="Add to wishlist">
+                                        <i class="far fa-heart"></i>
+                                    </button>
+                                    <button class="action-btn quick-view-btn" title="Quick view">
+                                        <i class="far fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn add-to-cart-btn" title="Add to cart">
+                                        <i class="fas fa-shopping-cart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-category">Vehicles</div>
+                                <h3 class="product-title">
+                                    <a href="product-detail.html">BMW 3 Series 2023</a>
+                                </h3>
+                                <div class="product-rating">
+                                    <div class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span class="rating-count">(89)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$45,999.99</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <span class="product-badge">Featured</span>
+                            <div class="product-img">
+                                <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.1&auto=format&fit=crop&w=400&q=80" alt="Modern Downtown Apartment">
+                                <div class="product-actions">
+                                    <button class="action-btn wishlist-btn" title="Add to wishlist">
+                                        <i class="far fa-heart"></i>
+                                    </button>
+                                    <button class="action-btn quick-view-btn" title="Quick view">
+                                        <i class="far fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn add-to-cart-btn" title="Add to cart">
+                                        <i class="fas fa-shopping-cart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-category">Properties</div>
+                                <h3 class="product-title">
+                                    <a href="product-detail.html">Modern Downtown Apartment</a>
+                                </h3>
+                                <div class="product-rating">
+                                    <div class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span class="rating-count">(64)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$299,999.99</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <span class="product-badge">Bestseller</span>
+                            <div class="product-img">
+                                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.1&auto=format&fit=crop&w=400&q=80" alt="Complete Web Development Course">
+                                <div class="product-actions">
+                                    <button class="action-btn wishlist-btn" title="Add to wishlist">
+                                        <i class="far fa-heart"></i>
+                                    </button>
+                                    <button class="action-btn quick-view-btn" title="Quick view">
+                                        <i class="far fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn course-preview-btn" title="Preview course">
+                                        <i class="fab fa-youtube"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-category">Education</div>
+                                <h3 class="product-title">
+                                    <a href="product-detail.html">Complete Web Development Course</a>
+                                </h3>
+                                <div class="product-rating">
+                                    <div class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span class="rating-count">(342)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$99.99</span>
+                                    <span class="old-price">$199.99</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <span class="product-badge">Electric</span>
+                            <div class="product-img">
+                                <img src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?ixlib=rb-4.0.1&auto=format&fit=crop&w=400&q=80" alt="Tesla Model 3">
+                                <div class="product-actions">
+                                    <button class="action-btn wishlist-btn" title="Add to wishlist">
+                                        <i class="far fa-heart"></i>
+                                    </button>
+                                    <button class="action-btn quick-view-btn" title="Quick view">
+                                        <i class="far fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn add-to-cart-btn" title="Add to cart">
+                                        <i class="fas fa-shopping-cart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-category">Vehicles</div>
+                                <h3 class="product-title">
+                                    <a href="product-detail.html">Tesla Model 3</a>
+                                </h3>
+                                <div class="product-rating">
+                                    <div class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span class="rating-count">(156)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$52,999.99</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <span class="product-badge">Luxury</span>
+                            <div class="product-img">
+                                <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?ixlib=rb-4.0.1&auto=format&fit=crop&w=400&q=80" alt="Luxury Villa with Pool">
+                                <div class="product-actions">
+                                    <button class="action-btn wishlist-btn" title="Add to wishlist">
+                                        <i class="far fa-heart"></i>
+                                    </button>
+                                    <button class="action-btn quick-view-btn" title="Quick view">
+                                        <i class="far fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn add-to-cart-btn" title="Add to cart">
+                                        <i class="fas fa-shopping-cart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-category">Properties</div>
+                                <h3 class="product-title">
+                                    <a href="product-detail.html">Luxury Villa with Pool</a>
+                                </h3>
+                                <div class="product-rating">
+                                    <div class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span class="rating-count">(23)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$899,999.99</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <span class="product-badge">Popular</span>
+                            <div class="product-img">
+                                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.1&auto=format&fit=crop&w=400&q=80" alt="Digital Marketing Masterclass">
+                                <div class="product-actions">
+                                    <button class="action-btn wishlist-btn" title="Add to wishlist">
+                                        <i class="far fa-heart"></i>
+                                    </button>
+                                    <button class="action-btn quick-view-btn" title="Quick view">
+                                        <i class="far fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn course-preview-btn" title="Preview course">
+                                        <i class="fab fa-youtube"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-category">Education</div>
+                                <h3 class="product-title">
+                                    <a href="product-detail.html">Digital Marketing Masterclass</a>
+                                </h3>
+                                <div class="product-rating">
+                                    <div class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span class="rating-count">(278)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$149.99</span>
+                                    <span class="old-price">$299.99</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="product-card">
+                            <div class="product-img">
+                                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-4.0.1&auto=format&fit=crop&w=400&q=80" alt="Smart Fitness Watch">
+                                <div class="product-actions">
+                                    <button class="action-btn wishlist-btn" title="Add to wishlist">
+                                        <i class="far fa-heart"></i>
+                                    </button>
+                                    <button class="action-btn quick-view-btn" title="Quick view">
+                                        <i class="far fa-eye"></i>
+                                    </button>
+                                    <button class="action-btn add-to-cart-btn" title="Add to cart">
+                                        <i class="fas fa-shopping-cart"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-content">
+                                <div class="product-category">Electronics</div>
+                                <h3 class="product-title">
+                                    <a href="product-detail.html">Smart Fitness Watch</a>
+                                </h3>
+                                <div class="product-rating">
+                                    <div class="rating-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span class="rating-count">(189)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$199.99</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Pagination -->
+                    <div class="pagination">
+                        <button class="page-btn" id="prevPage" disabled>
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        
+                        <div class="page-numbers">
+                            <button class="page-btn active">1</button>
+                            <button class="page-btn">2</button>
+                            <button class="page-btn">3</button>
+                        </div>
+                        
+                        <button class="page-btn" id="nextPage">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>NexShop</h3>
+                    <p>Your one-stop marketplace for everything - from electronics to vehicles, properties to courses.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="product-listing.html?category=electronics">Electronics</a></li>
+                        <li><a href="product-listing.html?category=fashion">Fashion</a></li>
+                        <li><a href="product-listing.html?category=cars">Vehicles</a></li>
+                        <li><a href="product-listing.html?category=properties">Properties</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Learn</h4>
+                    <ul>
+                        <li><a href="product-listing.html?category=courses">Online Courses</a></li>
+                        <li><a href="product-listing.html?category=tutorials">Video Tutorials</a></li>
+                        <li><a href="product-listing.html?category=ebooks">E-books</a></li>
+                        <li><a href="product-listing.html?category=webinars">Webinars</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Commerce St, New York, NY</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> support@nexshop.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 NexShop. All rights reserved.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-apple-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" id="closeCart"><i class="fas fa-times"></i></button>
+        </div>
+        
+        <div class="cart-items">
+            <p class="empty-cart">Your cart is empty</p>
+        </div>
+        
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-price">$0.00</span>
+            </div>
+            <a href="checkout.html" class="btn btn-primary btn-checkout">Proceed to Checkout</a>
+        </div>
+    </div>
+    
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Removed all JavaScript file references -->
+</body>
+</html>

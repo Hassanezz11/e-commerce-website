@@ -16,18 +16,43 @@ class Product extends Model
         'image',
         'quantity',
         'category_id',
-        'product_type', // Added product_type field for different product categories
-        'contact_phone', // Added contact_phone for non-cart products
+        'product_type', // normal, property, course
+        'contact_phone',
         'is_active',
-        'is_featured' // Added is_featured to fillable fields
+        'is_featured',
+        // Course fields
+        'course_link',
+        'instructor_name',
+        'duration',
+        'level',
+        'total_lessons',
+        'certificate_available'
     ];
 
     protected $casts = [
         'price' => 'decimal:2',
         'is_active' => 'boolean',
-        'is_featured' => 'boolean' // Added is_featured to casts
+        'is_featured' => 'boolean',
+        'certificate_available' => 'boolean'
     ];
 
+    // SIMPLE 3-TYPE SYSTEM
+    public function needsCart()
+    {
+        return $this->product_type === 'produit';
+    }
+
+    public function isContactOnly()
+    {
+        return $this->product_type === 'real_estate';
+    }
+
+    public function isCourse()
+    {
+        return $this->product_type === 'course';
+    }
+
+    // ... keep your other methods the same
     public function favorites()
     {
         return $this->hasMany(Favorite::class);
@@ -37,16 +62,6 @@ class Product extends Model
     {
         if (!$user) return false;
         return $this->favorites()->where('user_id', $user->id)->exists();
-    }
-
-    public function needsCart()
-    {
-        return $this->product_type === 'produit'; // Updated to use 'produit' instead of specific categories
-    }
-
-    public function isContactOnly()
-    {
-        return in_array($this->product_type, ['car', 'house', 'land', 'real_estate']);
     }
 
     public function category()
@@ -62,5 +77,13 @@ class Product extends Model
     public function orderItems()
     {
         return $this->hasMany(OrderItem::class);
+    }
+
+    public function getImageUrlAttribute()
+    {
+        if ($this->image) {
+            return asset($this->image);
+        }
+        return asset('images/default-product.jpg');
     }
 }

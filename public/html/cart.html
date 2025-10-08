@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | NexShop</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">NexShop</a>
+            </div>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item category-link">
+                        <a href="#" class="nav-link">Categories <i class="fas fa-chevron-down"></i></a>
+                        <div class="mega-menu">
+                            <div class="mega-menu-content">
+                                <div class="mega-menu-col">
+                                    <h4>Electronics</h4>
+                                    <a href="product-listing.html?category=phones">Smartphones</a>
+                                    <a href="product-listing.html?category=laptops">Laptops</a>
+                                    <a href="product-listing.html?category=tablets">Tablets</a>
+                                    <a href="product-listing.html?category=accessories">Accessories</a>
+                                </div>
+                                <div class="mega-menu-col">
+                                    <h4>Fashion</h4>
+                                    <a href="product-listing.html?category=men">Men's Fashion</a>
+                                    <a href="product-listing.html?category=women">Women's Fashion</a>
+                                    <a href="product-listing.html?category=shoes">Shoes</a>
+                                    <a href="product-listing.html?category=watches">Watches</a>
+                                </div>
+                                <div class="mega-menu-col">
+                                    <h4>Home & Kitchen</h4>
+                                    <a href="product-listing.html?category=furniture">Furniture</a>
+                                    <a href="product-listing.html?category=appliances">Appliances</a>
+                                    <a href="product-listing.html?category=decor">Home Decor</a>
+                                    <a href="product-listing.html?category=kitchen">Kitchenware</a>
+                                </div>
+                                <div class="mega-menu-col">
+                                    <h4>Beauty & Health</h4>
+                                    <a href="product-listing.html?category=skincare">Skincare</a>
+                                    <a href="product-listing.html?category=makeup">Makeup</a>
+                                    <a href="product-listing.html?category=hair">Hair Care</a>
+                                    <a href="product-listing.html?category=health">Health</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href="collections.html" class="nav-link">Collections</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Deals</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">About</a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Search products...">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                
+                <div class="user-actions">
+                    <a href="#" class="user-icon"><i class="far fa-user"></i></a>
+                    <button class="cart-icon" id="cartButton">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Cart Page Content -->
+    <main class="cart-page">
+        <div class="container">
+            <div class="page-header">
+                <h1>Shopping Cart</h1>
+                <nav class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <span>Cart</span>
+                </nav>
+            </div>
+
+            <div class="cart-content">
+                <div class="cart-items-section">
+                    <div class="cart-header-row">
+                        <div class="cart-col-product">Product</div>
+                        <div class="cart-col-price">Price</div>
+                        <div class="cart-col-quantity">Quantity</div>
+                        <div class="cart-col-total">Total</div>
+                        <div class="cart-col-remove"></div>
+                    </div>
+                    
+                    <div id="cartItemsList" class="cart-items-list">
+                        <!-- Cart items will be loaded here -->
+                    </div>
+                    
+                    <div class="cart-actions">
+                        <a href="product-listing.html" class="btn btn-outline">Continue Shopping</a>
+                        <button class="btn btn-secondary" id="clearCart">Clear Cart</button>
+                    </div>
+                </div>
+
+                <div class="cart-summary">
+                    <div class="summary-card">
+                        <h3>Order Summary</h3>
+                        
+                        <div class="summary-row">
+                            <span>Subtotal:</span>
+                            <span id="subtotal">$0.00</span>
+                        </div>
+                        
+                        <div class="summary-row">
+                            <span>Shipping:</span>
+                            <span id="shipping">Free</span>
+                        </div>
+                        
+                        <div class="summary-row">
+                            <span>Tax:</span>
+                            <span id="tax">$0.00</span>
+                        </div>
+                        
+                        <div class="summary-divider"></div>
+                        
+                        <div class="summary-row total-row">
+                            <span>Total:</span>
+                            <span id="totalAmount">$0.00</span>
+                        </div>
+                        
+                        <div class="promo-code">
+                            <input type="text" placeholder="Enter promo code" id="promoCode">
+                            <button class="btn btn-secondary" id="applyPromo">Apply</button>
+                        </div>
+                        
+                        <a href="checkout.html" class="btn btn-primary btn-checkout">Proceed to Checkout</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>NexShop</h3>
+                    <p>We offer the best products at the most competitive prices with exceptional customer service.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="product-listing.html?category=electronics">Electronics</a></li>
+                        <li><a href="product-listing.html?category=fashion">Fashion</a></li>
+                        <li><a href="product-listing.html?category=home">Home & Kitchen</a></li>
+                        <li><a href="product-listing.html?category=beauty">Beauty</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Commerce St, New York, NY</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> support@nexshop.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 NexShop. All rights reserved.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-apple-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- <script src="script.js"></script>
+    <script src="cart.js"></script> -->
+</body>
+</html>

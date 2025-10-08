@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexShop | Premium Multi-Category Marketplace</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html">NexShop</a>
+            </div>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item category-link">
+                        <a href="#" class="nav-link">Categories <i class="fas fa-chevron-down"></i></a>
+                        <div class="mega-menu">
+                            <div class="mega-menu-content">
+                                <div class="mega-menu-col">
+                                    <h4>Electronics</h4>
+                                    <a href="product-listing.html?category=phones">Smartphones</a>
+                                    <a href="product-listing.html?category=laptops">Laptops</a>
+                                    <a href="product-listing.html?category=tablets">Tablets</a>
+                                    <a href="product-listing.html?category=accessories">Accessories</a>
+                                </div>
+                                <div class="mega-menu-col">
+                                    <h4>Fashion</h4>
+                                    <a href="product-listing.html?category=men">Men's Fashion</a>
+                                    <a href="product-listing.html?category=women">Women's Fashion</a>
+                                    <a href="product-listing.html?category=shoes">Shoes</a>
+                                    <a href="product-listing.html?category=watches">Watches</a>
+                                </div>
+                                <div class="mega-menu-col">
+                                    <h4>Home & Kitchen</h4>
+                                    <a href="product-listing.html?category=furniture">Furniture</a>
+                                    <a href="product-listing.html?category=appliances">Appliances</a>
+                                    <a href="product-listing.html?category=decor">Home Decor</a>
+                                    <a href="product-listing.html?category=kitchen">Kitchenware</a>
+                                </div>
+                                <div class="mega-menu-col">
+                                    <h4>Beauty & Health</h4>
+                                    <a href="product-listing.html?category=skincare">Skincare</a>
+                                    <a href="product-listing.html?category=makeup">Makeup</a>
+                                    <a href="product-listing.html?category=hair">Hair Care</a>
+                                    <a href="product-listing.html?category=health">Health</a>
+                                </div>
+                                <div class="mega-menu-col">
+                                    <h4>Vehicles & Properties</h4>
+                                    <a href="product-listing.html?category=cars">Cars</a>
+                                    <a href="product-listing.html?category=motorcycles">Motorcycles</a>
+                                    <a href="product-listing.html?category=properties">Properties</a>
+                                    <a href="product-listing.html?category=land">Land</a>
+                                </div>
+                                <div class="mega-menu-col">
+                                    <h4>Education</h4>
+                                    <a href="product-listing.html?category=courses">Online Courses</a>
+                                    <a href="product-listing.html?category=tutorials">Video Tutorials</a>
+                                    <a href="product-listing.html?category=ebooks">E-books</a>
+                                    <a href="product-listing.html?category=webinars">Webinars</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href="collections.html" class="nav-link">Collections</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Deals</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">About</a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Search products...">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                
+                <div class="user-actions">
+                    <a href="#" class="user-icon"><i class="far fa-user"></i></a>
+                    <button class="cart-icon" id="cartButton">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section with Slider -->
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="slide active" style="background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1607082350899-7e105aa886ae?ixlib=rb-4.0.1&auto=format&fit=crop&w=1920&q=80')">
+                <div class="container">
+                    <div class="slide-content">
+                        <h1>Multi-Category Marketplace</h1>
+                        <p>From electronics to cars, properties to courses - discover everything you need in one place</p>
+                        <a href="product-listing.html" class="btn btn-primary">Explore Now</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="slide" style="background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.1&auto=format&fit=crop&w=1920&q=80')">
+                <div class="container">
+                    <div class="slide-content">
+                        <h1>Premium Vehicles & Properties</h1>
+                        <p>Find your dream car or perfect property with our extensive listings</p>
+                        <a href="product-listing.html?category=cars" class="btn btn-primary">Browse Vehicles</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="slide" style="background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.1&auto=format&fit=crop&w=1920&q=80')">
+                <div class="container">
+                    <div class="slide-content">
+                        <h1>Learn & Grow</h1>
+                        <p>Access premium courses and educational content to advance your skills</p>
+                        <a href="product-listing.html?category=courses" class="btn btn-primary">Start Learning</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="slider-controls">
+            <button class="slider-prev"><i class="fas fa-chevron-left"></i></button>
+            <button class="slider-next"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        
+        <div class="slider-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="categories section">
+        <div class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?ixlib=rb-4.0.1&auto=format&fit=crop&w=500&q=80" alt="Electronics">
+                    </div>
+                    <div class="category-content">
+                        <h3>Electronics</h3>
+                        <a href="product-listing.html?category=electronics" class="category-link">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?ixlib=rb-4.0.1&auto=format&fit=crop&w=500&q=80" alt="Fashion">
+                    </div>
+                    <div class="category-content">
+                        <h3>Fashion</h3>
+                        <a href="product-listing.html?category=fashion" class="category-link">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?ixlib=rb-4.0.1&auto=format&fit=crop&w=500&q=80" alt="Cars">
+                    </div>
+                    <div class="category-content">
+                        <h3>Vehicles</h3>
+                        <a href="product-listing.html?category=cars" class="category-link">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.1&auto=format&fit=crop&w=500&q=80" alt="Properties">
+                    </div>
+                    <div class="category-content">
+                        <h3>Properties</h3>
+                        <a href="product-listing.html?category=properties" class="category-link">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.1&auto=format&fit=crop&w=500&q=80" alt="Courses">
+                    </div>
+                    <div class="category-content">
+                        <h3>Online Courses</h3>
+                        <a href="product-listing.html?category=courses" class="category-link">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="category-card">
+                    <div class="category-img">
+                        <img src="https://images.unsplash.com/photo-1556020685-ae41abfc9365?ixlib=rb-4.0.1&auto=format&fit=crop&w=500&q=80" alt="Home & Kitchen">
+                    </div>
+                    <div class="category-content">
+                        <h3>Home & Kitchen</h3>
+                        <a href="product-listing.html?category=home" class="category-link">Explore <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="products section">
+        <div class="container">
+            <h2 class="section-title">Featured Products</h2>
+            
+            <div class="products-grid" id="featuredProducts">
+                <!-- Products will be loaded via JavaScript -->
+            </div>
+            
+            <div class="section-footer">
+                <a href="product-listing.html" class="btn btn-outline">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offer Banner -->
+    <section class="banner">
+        <div class="container">
+            <div class="banner-content">
+                <h2>Multi-Category Sale</h2>
+                <h3>Up to 50% Off</h3>
+                <p>Limited time offer across all categories - electronics, vehicles, properties, and courses!</p>
+                <a href="product-listing.html?category=sale" class="btn btn-light">Shop Sale</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial active">
+                    <div class="testimonial-content">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Amazing platform! I found my dream car and even enrolled in a great course. The variety is incredible!"</p>
+                        <div class="testimonial-author">
+                            <h4>Sarah Johnson</h4>
+                            <span>Multi-Category Customer</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p>"Bought a property and took several courses through this platform. Everything in one place - so convenient!"</p>
+                        <div class="testimonial-author">
+                            <h4>Michael Thompson</h4>
+                            <span>Property & Education Customer</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"The course selection is fantastic! High-quality content with direct YouTube integration. Highly recommended!"</p>
+                        <div class="testimonial-author">
+                            <h4>Emma Rodriguez</h4>
+                            <span>Course Student</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-dots">
+                <span class="testimonial-dot active"></span>
+                <span class="testimonial-dot"></span>
+                <span class="testimonial-dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Subscribe to Our Newsletter</h2>
+                <p>Get the latest updates on new products, courses, properties, and exclusive discounts across all categories.</p>
+                
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>NexShop</h3>
+                    <p>Your one-stop marketplace for everything - from electronics to vehicles, properties to courses. We offer the best products and services at competitive prices.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="product-listing.html?category=electronics">Electronics</a></li>
+                        <li><a href="product-listing.html?category=fashion">Fashion</a></li>
+                        <li><a href="product-listing.html?category=cars">Vehicles</a></li>
+                        <li><a href="product-listing.html?category=properties">Properties</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Learn</h4>
+                    <ul>
+                        <li><a href="product-listing.html?category=courses">Online Courses</a></li>
+                        <li><a href="product-listing.html?category=tutorials">Video Tutorials</a></li>
+                        <li><a href="product-listing.html?category=ebooks">E-books</a></li>
+                        <li><a href="product-listing.html?category=webinars">Webinars</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Commerce St, New York, NY</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> support@nexshop.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 NexShop. All rights reserved.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-apple-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-cart" id="closeCart"><i class="fas fa-times"></i></button>
+        </div>
+        
+        <div class="cart-items">
+            <!-- Cart items will be loaded via JavaScript -->
+        </div>
+        
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-price">$0.00</span>
+            </div>
+            <a href="checkout.html" class="btn btn-primary btn-checkout">Proceed to Checkout</a>
+        </div>
+    </div>
+    
+    <div class="overlay" id="overlay"></div>
+
+    <!-- <script src="script.js"></script> -->
+     <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            initHeroSlider()
+            // Other initialization functions can be called here
+        })
+
+        function initHeroSlider() {
+            const slides = document.querySelectorAll(".slide")
+            const dots = document.querySelectorAll(".dot")
+            const prevBtn = document.querySelector(".slider-prev")
+            const nextBtn = document.querySelector(".slider-next")
+
+            if (!slides.length) return
+
+            let currentSlide = 0
+            let slideInterval
+
+            function showSlide(index) {
+                slides.forEach((slide) => slide.classList.remove("active"))
+                dots.forEach((dot) => dot.classList.remove("active"))
+
+                slides[index].classList.add("active")
+                if (dots[index]) dots[index].classList.add("active")
+
+                currentSlide = index
+            }
+
+            function nextSlide() {
+                showSlide((currentSlide + 1) % slides.length)
+            }
+
+            function prevSlide() {
+                showSlide((currentSlide - 1 + slides.length) % slides.length)
+            }
+
+            if (nextBtn) nextBtn.addEventListener("click", nextSlide)
+            if (prevBtn) prevBtn.addEventListener("click", prevSlide)
+
+            dots.forEach((dot, index) => {
+                dot.addEventListener("click", () => showSlide(index))
+            })
+
+            // Auto-slide
+            slideInterval = setInterval(nextSlide, 5000)
+
+            // Pause on hover
+            const hero = document.querySelector(".hero")
+            if (hero) {
+                hero.addEventListener("mouseenter", () => clearInterval(slideInterval))
+                hero.addEventListener("mouseleave", () => {
+                slideInterval = setInterval(nextSlide, 5000)
+                })
+            }
+            }
+     </script>
+</body>
+</html>

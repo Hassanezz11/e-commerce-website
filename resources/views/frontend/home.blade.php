@@ -1,597 +1,1264 @@
 @extends('layouts.app')
 
 @section('content')
-<!-- Made showcase full width and moved it outside the container -->
-<div class="promotional-carousel mb-5">
-    <div class="carousel-container">
-        <div class="carousel-slide active" data-slide="0">
-            <div class="slide-content">
-                <div class="slide-image">
-                    <img src="/placeholder.svg?height=400&width=600" alt="Voitures de Luxe">
-                    <div class="slide-overlay"></div>
-                </div>
-                <div class="slide-text">
-                    <h2><i class="fas fa-car me-2"></i>Voitures de Qualité</h2>
-                    <p>Découvrez notre collection exceptionnelle de véhicules neufs et d'occasion. Des voitures de luxe aux modèles économiques, trouvez le véhicule parfait pour vos besoins.</p>
-                    <div class="slide-features">
-                        <span><i class="fas fa-check-circle me-1"></i>Garantie Qualité</span>
-                        <span><i class="fas fa-shield-alt me-1"></i>Inspection Complète</span>
-                        <span><i class="fas fa-handshake me-1"></i>Service Client</span>
+ {{-- Full Page Showcase - Redesigned  --}}
+<div class="fullpage-showcase">
+    <div class="showcase-slides">
+         Slide 1 
+        <div class="showcase-slide active" data-slide="0">
+            <div class="slide-background">
+                <img src="/images/car.jpg" alt="Voitures de Luxe">
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide-content container">
+                <div class="row align-items-center h-100">
+                    <div class="col-lg-7">
+                        <div class="slide-text">
+                            <div class="slide-label">COLLECTION AUTOMOBILE</div>
+                            <h1 class="slide-title">
+                                Voitures de<br>Qualité Premium
+                            </h1>
+                            <p class="slide-description">
+                                Découvrez notre sélection exceptionnelle de véhicules neufs et d'occasion. 
+                                Des voitures de luxe aux modèles économiques, trouvez le véhicule parfait pour vos besoins.
+                            </p>
+                            <div class="slide-features">
+                                <div class="feature-item">
+                                    <i class="fas fa-check-circle"></i>
+                                    <span>Garantie Qualité</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>Inspection Complète</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-handshake"></i>
+                                    <span>Service Client Premium</span>
+                                </div>
+                            </div>
+                            <div class="slide-actions">
+                                <a href="#featured-products" class="btn-primary-custom">
+                                    Explorer la Collection
+                                    <i class="fas fa-arrow-right ms-2"></i>
+                                </a>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
 
-        <div class="carousel-slide" data-slide="1">
-            <div class="slide-content">
-                <div class="slide-image">
-                    <img src="/placeholder.svg?height=400&width=600" alt="Maisons Modernes">
-                    <div class="slide-overlay"></div>
-                </div>
-                <div class="slide-text">
-                    <h2><i class="fas fa-home me-2"></i>Immobilier Premium</h2>
-                    <p>Explorez notre portefeuille d'immobilier résidentiel et commercial. Maisons, appartements, villas - nous avons la propriété idéale pour votre investissement.</p>
-                    <div class="slide-features">
-                        <span><i class="fas fa-map-marker-alt me-1"></i>Emplacements Prime</span>
-                        <span><i class="fas fa-key me-1"></i>Clés en Main</span>
-                        <span><i class="fas fa-chart-line me-1"></i>Bon Investissement</span>
+         {{-- Slide 2  --}}
+        <div class="showcase-slide" data-slide="1">
+            <div class="slide-background">
+                <img src="/images/immob.jpg" alt="Maisons Modernes">
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide-content container">
+                <div class="row align-items-center h-100">
+                    <div class="col-lg-7">
+                        <div class="slide-text">
+                            <div class="slide-label">IMMOBILIER DE PRESTIGE</div>
+                            <h1 class="slide-title">
+                                Propriétés<br>d'Exception
+                            </h1>
+                            <p class="slide-description">
+                                Explorez notre portefeuille d'immobilier résidentiel et commercial. 
+                                Maisons, appartements, villas - nous avons la propriété idéale pour votre investissement.
+                            </p>
+                            <div class="slide-features">
+                                <div class="feature-item">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>Emplacements Prime</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-key"></i>
+                                    <span>Clés en Main</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-chart-line"></i>
+                                    <span>Investissement Rentable</span>
+                                </div>
+                            </div>
+                            <div class="slide-actions">
+                                <a href="#featured-products" class="btn-primary-custom">
+                                    Découvrir les Propriétés
+                                    <i class="fas fa-arrow-right ms-2"></i>
+                                </a>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
 
-        <div class="carousel-slide" data-slide="2">
-            <div class="slide-content">
-                <div class="slide-image">
-                    <img src="/placeholder.svg?height=400&width=600" alt="Terrains à Vendre">
-                    <div class="slide-overlay"></div>
-                </div>
-                <div class="slide-text">
-                    <h2><i class="fas fa-mountain me-2"></i>Terrains d'Exception</h2>
-                    <p>Investissez dans l'avenir avec nos terrains soigneusement sélectionnés. Parfaits pour la construction résidentielle, commerciale ou agricole.</p>
-                    <div class="slide-features">
-                        <span><i class="fas fa-ruler-combined me-1"></i>Surfaces Variées</span>
-                        <span><i class="fas fa-leaf me-1"></i>Environnement Naturel</span>
-                        <span><i class="fas fa-building me-1"></i>Potentiel de Développement</span>
+         {{-- Slide 3  --}}
+        <div class="showcase-slide" data-slide="2">
+            <div class="slide-background">
+                <img src="/images/land.jpg" alt="Terrains à Vendre">
+                <div class="slide-overlay"></div>
+            </div>
+            <div class="slide-content container">
+                <div class="row align-items-center h-100">
+                    <div class="col-lg-7">
+                        <div class="slide-text">
+                            <div class="slide-label">TERRAINS PREMIUM</div>
+                            <h1 class="slide-title">
+                                Investissez dans<br>l'Avenir
+                            </h1>
+                            <p class="slide-description">
+                                Investissez dans l'avenir avec nos terrains soigneusement sélectionnés. 
+                                Parfaits pour la construction résidentielle, commerciale ou agricole.
+                            </p>
+                            <div class="slide-features">
+                                <div class="feature-item">
+                                    <i class="fas fa-ruler-combined"></i>
+                                    <span>Surfaces Variées</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-leaf"></i>
+                                    <span>Environnement Naturel</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-building"></i>
+                                    <span>Potentiel de Développement</span>
+                                </div>
+                            </div>
+                            <div class="slide-actions">
+                                <a href="#featured-products" class="btn-primary-custom">
+                                    Explorer les Terrains
+                                    <i class="fas fa-arrow-right ms-2"></i>
+                                </a>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
+    </div>
 
-        <!-- Navigation arrows -->
-        <button class="carousel-nav prev" onclick="changeSlide(-1)">
-            <i class="fas fa-chevron-left"></i>
-        </button>
-        <button class="carousel-nav next" onclick="changeSlide(1)">
-            <i class="fas fa-chevron-right"></i>
-        </button>
+     {{-- Navigation  --}}
+    <button class="showcase-nav prev" onclick="changeSlide(-1)" aria-label="Previous slide">
+        <i class="fas fa-chevron-left"></i>
+    </button>
+    <button class="showcase-nav next" onclick="changeSlide(1)" aria-label="Next slide">
+        <i class="fas fa-chevron-right"></i>
+    </button>
 
-        <!-- Dot indicators -->
-        <div class="carousel-dots">
-            <span class="dot active" onclick="currentSlide(1)"></span>
-            <span class="dot" onclick="currentSlide(2)"></span>
-            <span class="dot" onclick="currentSlide(3)"></span>
+     {{-- Indicators  --}}
+    <div class="showcase-indicators">
+        <button class="indicator active" onclick="currentSlide(0)" aria-label="Slide 1"></button>
+        <button class="indicator" onclick="currentSlide(1)" aria-label="Slide 2"></button>
+        <button class="indicator" onclick="currentSlide(2)" aria-label="Slide 3"></button>
+    </div>
+
+     {{-- Scroll Down Indicator  --}}
+    <div class="scroll-down" onclick="document.querySelector('.categories-section').scrollIntoView({behavior: 'smooth'})">
+        <span class="scroll-text">Découvrir</span>
+        <div class="scroll-arrow-container">
+            <i class="fas fa-chevron-down scroll-arrow"></i>
         </div>
     </div>
 </div>
 
-<div class="container mt-4">
-    <div class="row g-4">
-        <!-- Updated existing sidebar styling to be smaller and blend with new design -->
-        <div class="col-md-3">
-            <div class="sidebar-enhanced-compact">
-                @include('frontend.partials.sidebar', ['categories' => \App\Models\Category::all()])
-            </div>
+ {{-- Categories Section  --}}
+<section class="categories-section" id="categories">
+    <div class="container">
+        <div class="section-header text-center">
+            <div class="section-label">NOS CATÉGORIES</div>
+            <h2 class="section-title">
+                Explorez Notre<br>Collection
+            </h2>
+            <p class="section-subtitle">Découvrez nos différentes catégories de produits premium</p>
         </div>
+        <div class="row g-4">
+            @foreach ($categories as $category)
+            <div class="col-md-6 col-lg-4">
+                <a href="{{ route('category.products', $category->slug) }}" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-{{ $category->icon ?? 'tag' }}"></i>
+                    </div>
+                    <h5 class="category-title">{{ $category->name }}</h5>
+                    <p class="category-description">{{ $category->description ?? 'Découvrez nos produits' }}</p>
+                    <div class="category-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </a>
+            </div>
+            @endforeach
+        </div>
+    </div>
+</section>
 
-        <div class="col-md-9">
-            <!-- Removed extra hero banner to simplify layout -->
-            <div class="d-flex justify-content-between align-items-center mb-4">
-                <div class="d-flex align-items-center gap-3">
-                    <h5 class="mb-0 fw-semibold">
-                        <i class="fas fa-fire text-danger me-2"></i>
-                        Produits en Vedette
-                    </h5>
-                    <span class="badge bg-primary">{{ $featuredProducts->count() }} articles</span>
+ {{-- Featured Products  --}}
+<section class="featured-products" id="featured-products">
+    <div class="container">
+        <div class="section-header text-center">
+            <div class="section-label">SÉLECTION PREMIUM</div>
+            <h2 class="section-title">
+                Produits en<br>Vedette
+            </h2>
+            <p class="section-subtitle">Découvrez notre sélection exclusive de produits premium</p>
+        </div>
+        <div class="row g-4">
+            @foreach ($featuredProducts as $product)
+            <div class="col-md-6 col-lg-4 col-xl-3">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="{{ $product->image_url ?? '/images/placeholder.png' }}" alt="{{ $product->name }}">
+                        <div class="product-overlay">
+                            <a href="{{ route('product.show', $product->id) }}" class="product-view-btn">
+                                <i class="fas fa-eye"></i>
+                                <span>Voir Détails</span>
+                            </a>
+                        </div>
+                        @if($product->is_featured)
+                        <span class="featured-badge">
+                            <i class="fas fa-star"></i>
+                        </span>
+                        @endif
+                    </div>
+                    <div class="product-info">
+                        <div class="product-category">{{ $product->category->name ?? 'Non catégorisé' }}</div>
+                        <h5 class="product-title">{{ $product->name }}</h5>
+                        <div class="product-meta">
+                            <span class="location">
+                                <i class="fas fa-map-marker-alt"></i> {{ $product->location ?? 'Maroc' }}
+                            </span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price">{{ number_format($product->price, 0, ',', ' ') }} <span class="currency">MAD</span></span>
+                        </div>
+                    </div>
                 </div>
             </div>
-            
-            <div class="row g-4">
-                @forelse ($featuredProducts as $product)
-                    <div class="col-md-6 col-lg-4">
-                        <div class="product-card">
-                            @if ($product->image)
-                                <div class="position-relative overflow-hidden">
-                                    <img src="{{ asset($product->image) }}" class="card-img-top" alt="{{ $product->name }}">
-                                    <div class="position-absolute top-0 start-0 p-2">
-                                        <span class="badge bg-warning text-dark">
-                                            <i class="fas fa-star me-1"></i>En Vedette
-                                        </span>
-                                    </div>
-                                </div>
-                            @else
-                                <div class="card-img-top bg-light d-flex align-items-center justify-content-center" style="height: 200px;">
-                                    <div class="text-center text-muted">
-                                        <i class="fas fa-image mb-2" style="font-size: 2rem;"></i>
-                                        <p class="small mb-0">Aucune Image Disponible</p>
-                                    </div>
-                                </div>
-                            @endif
-                            
-                            <div class="card-body">
-                                <h5 class="card-title text-balance">{{ $product->name }}</h5>
-                                <p class="price">{{ number_format($product->price, 2) }} MAD</p>
-                                <p class="card-text">{{ Str::limit($product->description, 60) }}</p>
-                                
-                                <div class="d-flex gap-2 mt-auto">
-                                    <a href="{{ route('product.show', $product->id) }}" class="btn btn-primary flex-fill">
-                                        <i class="fas fa-eye me-1"></i>Voir les Détails
-                                    </a>
-                                </div>
-                            </div>
-                        </div>
+            @endforeach
+        </div>
+        <div class="text-center mt-5">
+            <a href="{{ route('products.index') }}" class="btn-secondary-custom">
+                Voir Tous les Produits
+                <i class="fas fa-arrow-right ms-2"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+ {{-- Stats Section  --}}
+<section class="stats-section">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-3 col-6">
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
                     </div>
-                @empty
-                    <div class="col-12">
-                        <div class="text-center py-5">
-                            <div class="mb-4">
-                                <i class="fas fa-box-open text-muted" style="font-size: 5rem; opacity: 0.2;"></i>
-                            </div>
-                            <h3 class="text-muted mb-3">Aucun Produit en Vedette Disponible</h3>
-                            <p class="text-muted mb-4">Nous travaillons à ajouter des produits exceptionnels à notre collection en vedette. Revenez bientôt !</p>
-                        </div>
+                    <h3 class="stat-number" data-count="5000">0</h3>
+                    <p class="stat-label">Clients Satisfaits</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-home"></i>
                     </div>
-                @endforelse
+                    <h3 class="stat-number" data-count="1200">0</h3>
+                    <p class="stat-label">Propriétés Vendues</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3 class="stat-number" data-count="800">0</h3>
+                    <p class="stat-label">Véhicules Livrés</p>
+                </div>
+            </div>
+            <div class="col-md-3 col-6">
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="stat-number" data-count="5">0</h3>
+                    <p class="stat-label">Années d'Expérience</p>
+                </div>
             </div>
         </div>
     </div>
-</div>
+</section>
 
-<!-- Updated carousel styles to use gray colors and full width -->
+ {{-- Newsletter Section  --}}
+<section class="newsletter-section">
+    <div class="container">
+        <div class="newsletter-content">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="newsletter-text">
+                        <div class="section-label light">NEWSLETTER</div>
+                        <h3 class="newsletter-title">
+                            Restez Informé de<br>Nos Dernières Offres
+                        </h3>
+                        <p class="newsletter-subtitle">Inscrivez-vous à notre newsletter pour recevoir les meilleures opportunités</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <form class="newsletter-form">
+                        <div class="form-group">
+                            <input type="email" class="form-control" placeholder="Votre adresse email" required>
+                            <button class="btn-submit" type="submit">
+                                <span>S'inscrire</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
 <style>
-.promotional-carousel {
-    position: relative;
-    overflow: hidden;
-    box-shadow: 0 20px 60px rgba(0,0,0,0.15);
-    background: linear-gradient(135deg, #6b7280, #4b5563);
-    margin-bottom: 0;
-    width: 100%;
-}
+    /* Full Page Showcase - Redesigned */
+    .fullpage-showcase {
+        position: relative;
+        height: 100vh;
+        overflow: hidden;
+        background: var(--charcoal);
+    }
 
-.carousel-container {
-    position: relative;
-    height: 450px;
-    overflow: hidden;
-}
+    .showcase-slides {
+        height: 100%;
+        position: relative;
+    }
 
-.carousel-slide {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    opacity: 0;
-    transform: translateX(100%);
-    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.carousel-slide.active {
-    opacity: 1;
-    transform: translateX(0);
-}
-
-.carousel-slide.prev {
-    transform: translateX(-100%);
-}
-
-.slide-content {
-    display: flex;
-    height: 100%;
-    align-items: center;
-}
-
-.slide-image {
-    flex: 1;
-    height: 100%;
-    position: relative;
-    overflow: hidden;
-}
-
-.slide-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform 0.8s ease;
-}
-
-.carousel-slide.active .slide-image img {
-    transform: scale(1.05);
-}
-
-.slide-overlay {
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    background: linear-gradient(135deg, rgba(107, 114, 128, 0.85), rgba(75, 85, 99, 0.75));
-}
-
-.slide-text {
-    flex: 1;
-    padding: 40px;
-    color: white;
-    position: relative;
-    z-index: 2;
-}
-
-.slide-text h2 {
-    font-family: 'Space Grotesk', sans-serif;
-    font-size: 2.5rem;
-    font-weight: 700;
-    margin-bottom: 20px;
-    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
-    animation: slideInUp 0.8s ease 0.3s both;
-}
-
-.slide-text p {
-    font-size: 1.1rem;
-    line-height: 1.7;
-    margin-bottom: 25px;
-    opacity: 0.95;
-    animation: slideInUp 0.8s ease 0.5s both;
-}
-
-.slide-features {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    animation: slideInUp 0.8s ease 0.7s both;
-}
-
-.slide-features span {
-    display: flex;
-    align-items: center;
-    font-weight: 500;
-    color: #f3f4f6;
-    font-size: 0.95rem;
-}
-
-.carousel-nav {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    background: rgba(255,255,255,0.15);
-    border: 2px solid rgba(255,255,255,0.2);
-    color: white;
-    width: 50px;
-    height: 50px;
-    border-radius: 50%;
-    font-size: 18px;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    backdrop-filter: blur(10px);
-    z-index: 10;
-}
-
-.carousel-nav:hover {
-    background: rgba(255,255,255,0.25);
-    border-color: rgba(255,255,255,0.4);
-    transform: translateY(-50%) scale(1.1);
-}
-
-.carousel-nav.prev {
-    left: 20px;
-}
-
-.carousel-nav.next {
-    right: 20px;
-}
-
-.carousel-dots {
-    position: absolute;
-    bottom: 20px;
-    left: 50%;
-    transform: translateX(-50%);
-    display: flex;
-    gap: 12px;
-    z-index: 10;
-}
-
-.dot {
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-    background: rgba(255,255,255,0.3);
-    cursor: pointer;
-    transition: all 0.3s ease;
-    border: 2px solid transparent;
-}
-
-.dot.active {
-    background: #f3f4f6;
-    border-color: rgba(255,255,255,0.5);
-    transform: scale(1.2);
-}
-
-.dot:hover {
-    background: rgba(255,255,255,0.6);
-}
-
-@keyframes slideInUp {
-    from {
+    .showcase-slide {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
         opacity: 0;
-        transform: translateY(30px);
+        visibility: hidden;
+        transition: opacity 1.2s cubic-bezier(0.4, 0, 0.2, 1), visibility 1.2s;
     }
-    to {
+
+    .showcase-slide.active {
         opacity: 1;
-        transform: translateY(0);
+        visibility: visible;
     }
-}
 
-/* Updated sidebar styling to be more compact and blend with new design */
-.sidebar-enhanced-compact {
-    background: linear-gradient(135deg, #f8fafc, #e2e8f0);
-    border-radius: 12px;
-    padding: 15px;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
-    font-size: 0.9rem;
-}
-
-.sidebar-enhanced-compact .list-group-item {
-    border: none;
-    background: transparent;
-    padding: 8px 12px;
-    border-radius: 8px;
-    margin-bottom: 4px;
-    transition: all 0.3s ease;
-}
-
-.sidebar-enhanced-compact .list-group-item:hover {
-    background: rgba(107, 114, 128, 0.1);
-    transform: translateX(5px);
-}
-
-.sidebar-enhanced-compact .list-group-item i {
-    color: #6b7280;
-    margin-right: 8px;
-}
-
-/* Responsive design */
-@media (max-width: 768px) {
-    .carousel-container {
-        height: 400px; /* Increased height for better mobile viewing */
+    .slide-background {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
     }
-    
+
+    .slide-background img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        transform: scale(1);
+        transition: transform 8s ease-out;
+    }
+
+    .showcase-slide.active .slide-background img {
+        transform: scale(1.1);
+    }
+
+    .slide-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(135deg, 
+            rgba(26, 26, 26, 0.85) 0%, 
+            rgba(230, 126, 80, 0.4) 50%,
+            rgba(26, 26, 26, 0.85) 100%
+        );
+    }
+
     .slide-content {
-        flex-direction: column;
+        position: relative;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        color: white;
+        z-index: 2;
     }
-    
-    .slide-image {
-        height: 50%; /* Better balance between image and text */
-    }
-    
+
     .slide-text {
-        padding: 15px 20px; /* Optimized padding */
-        height: 50%;
+        max-width: 650px;
+        animation: slideTextIn 1s ease-out;
+    }
+
+    @keyframes slideTextIn {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .slide-label {
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: var(--primary-orange);
+        margin-bottom: 20px;
+        display: inline-block;
+    }
+
+    .slide-title {
+        font-size: 4.5rem;
+        font-weight: 700;
+        margin-bottom: 24px;
+        font-family: 'Playfair Display', serif;
+        line-height: 1.1;
+        letter-spacing: -0.03em;
+    }
+
+    .slide-description {
+        font-size: 1.15rem;
+        margin-bottom: 32px;
+        line-height: 1.8;
+        opacity: 0.95;
+        font-weight: 400;
+    }
+
+    .slide-features {
         display: flex;
         flex-direction: column;
-        justify-content: center;
+        gap: 14px;
+        margin-bottom: 40px;
     }
-    
-    .slide-text h2 {
-        font-size: 1.6rem; /* Slightly larger for readability */
-        margin-bottom: 8px;
-        line-height: 1.3;
-    }
-    
-    .slide-text p {
-        font-size: 0.9rem;
-        margin-bottom: 12px;
-        line-height: 1.5;
-    }
-    
-    .slide-features {
-        flex-direction: row;
-        flex-wrap: wrap;
-        gap: 6px;
-        justify-content: center; /* Center align features */
-    }
-    
-    .slide-features span {
-        font-size: 0.75rem;
-        background: rgba(255,255,255,0.1);
-        padding: 4px 8px;
-        border-radius: 12px;
-        backdrop-filter: blur(5px);
-    }
-    
-    .carousel-nav {
-        width: 35px;
-        height: 35px;
-        font-size: 12px;
-    }
-    
-    .carousel-nav.prev {
-        left: 10px;
-    }
-    
-    .carousel-nav.next {
-        right: 10px;
-    }
-    
-    .carousel-dots {
-        bottom: 15px;
-        gap: 8px;
-    }
-    
-    .dot {
-        width: 10px;
-        height: 10px;
-    }
-    
-    /* Better sidebar responsiveness */
-    .sidebar-enhanced-compact {
-        margin-bottom: 20px;
-        padding: 12px;
-    }
-}
 
-@media (max-width: 576px) {
-    .carousel-container {
-        height: 350px; /* Optimized for small screens */
+    .feature-item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-size: 1rem;
+        font-weight: 500;
     }
-    
-    .slide-text {
-        padding: 12px 15px;
-        display: flex
+
+    .feature-item i {
+        color: var(--primary-orange);
+        font-size: 18px;
+    }
+
+    .slide-actions {
+        display: flex;
+        gap: 16px;
+        flex-wrap: wrap;
+    }
+
+    .btn-primary-custom {
+        padding: 18px 36px;
+        background: var(--primary-orange);
+        color: white;
+        border: none;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 15px;
+        letter-spacing: 0.3px;
+        transition: var(--transition-fast);
+        display: inline-flex;
+        align-items: center;
+        box-shadow: 0 8px 24px rgba(230, 126, 80, 0.4);
+    }
+
+    .btn-primary-custom:hover {
+        background: var(--primary-orange-dark);
+        transform: translateY(-3px);
+        box-shadow: 0 12px 32px rgba(230, 126, 80, 0.5);
+        color: white;
+    }
+
+    .btn-secondary-custom {
+        padding: 16px 32px;
+        background: transparent;
+        color: var(--primary-orange);
+        border: 2px solid var(--primary-orange);
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 15px;
+        letter-spacing: 0.3px;
+        transition: var(--transition-fast);
+        display: inline-flex;
+        align-items: center;
+    }
+
+    .btn-secondary-custom:hover {
+        background: var(--primary-orange);
+        color: white;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(230, 126, 80, 0.3);
+    }
+
+    /* Navigation Buttons */
+    .showcase-nav {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: rgba(255, 255, 255, 0.15);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        color: white;
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: var(--transition-fast);
+        z-index: 10;
+    }
+
+    .showcase-nav:hover {
+        background: var(--primary-orange);
+        border-color: var(--primary-orange);
+        transform: translateY(-50%) scale(1.1);
+    }
+
+    .showcase-nav.prev {
+        left: 40px;
+    }
+
+    .showcase-nav.next {
+        right: 40px;
+    }
+
+    /* Indicators */
+    .showcase-indicators {
+        position: absolute;
+        bottom: 40px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        gap: 12px;
+        z-index: 10;
+    }
+
+    .indicator {
+        width: 40px;
+        height: 4px;
+        border-radius: 2px;
+        background: rgba(255, 255, 255, 0.4);
+        cursor: pointer;
+        transition: var(--transition-fast);
+        border: none;
+        padding: 0;
+    }
+
+    .indicator.active {
+        background: var(--primary-orange);
+        width: 60px;
+    }
+
+    .indicator:hover {
+        background: rgba(255, 255, 255, 0.6);
+    }
+
+    /* Scroll Down Indicator */
+    .scroll-down {
+        position: absolute;
+        bottom: 40px;
+        right: 40px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        color: white;
+        z-index: 10;
+        cursor: pointer;
+        transition: var(--transition-fast);
+    }
+
+    .scroll-down:hover {
+        transform: translateY(4px);
+    }
+
+    .scroll-text {
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        opacity: 0.8;
+    }
+
+    .scroll-arrow-container {
+        width: 32px;
+        height: 32px;
+        border: 2px solid rgba(255, 255, 255, 0.4);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
         justify-content: center;
     }
-    
-    .slide-text h2 {
-        font-size: 1.4rem;
-        margin-bottom: 6px;
+
+    .scroll-arrow {
+        animation: scrollBounce 2s infinite;
     }
-    
-    .slide-text p {
-        font-size: 0.8rem;
-        margin-bottom: 10px;
-        display: -webkit-box;
-        -webkit-line-clamp: 2; /* Limit to 2 lines on very small screens */
-        -webkit-box-orient: vertical;
+
+    @keyframes scrollBounce {
+        0%, 100% {
+            transform: translateY(0);
+        }
+        50% {
+            transform: translateY(4px);
+        }
+    }
+
+    /* Categories Section */
+    .categories-section {
+        padding: 120px 0;
+        background: var(--warm-white);
+    }
+
+    .section-header {
+        margin-bottom: 80px;
+    }
+
+    .section-label {
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: var(--primary-orange);
+        margin-bottom: 16px;
+    }
+
+    .section-label.light {
+        color: white;
+    }
+
+    .section-title {
+        font-size: 3.5rem;
+        font-weight: 700;
+        color: var(--text-primary);
+        font-family: 'Playfair Display', serif;
+        margin-bottom: 20px;
+        line-height: 1.2;
+    }
+
+    .section-subtitle {
+        font-size: 1.15rem;
+        color: var(--text-secondary);
+        max-width: 600px;
+        margin: 0 auto;
+        line-height: 1.7;
+    }
+
+    .category-card {
+        background: white;
+        border-radius: 24px;
+        padding: 48px 32px;
+        text-align: center;
+        box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+        transition: var(--transition-smooth);
+        border: 1px solid var(--border-color);
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-decoration: none;
+        position: relative;
         overflow: hidden;
     }
-    
-    .slide-features span {
-        font-size: 0.7rem;
-        padding: 3px 6px;
+
+    .category-card::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: linear-gradient(90deg, var(--primary-orange), var(--accent-terracotta));
+        transform: scaleX(0);
+        transition: transform 0.5s ease;
     }
-    
-    .carousel-nav {
-        width: 30px;
-        height: 30px;
-        font-size: 10px;
+
+    .category-card:hover {
+        transform: translateY(-12px);
+        box-shadow: 0 16px 48px rgba(0, 0, 0, 0.12);
+        border-color: var(--primary-orange);
     }
-    
-    .carousel-nav.prev {
-        left: 5px;
+
+    .category-card:hover::before {
+        transform: scaleX(1);
     }
-    
-    .carousel-nav.next {
-        right: 5px;
+
+    .category-icon {
+        width: 90px;
+        height: 90px;
+        background: linear-gradient(135deg, var(--primary-orange), var(--accent-terracotta));
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 28px;
+        font-size: 2.2rem;
+        color: white;
+        transition: var(--transition-bounce);
     }
-    
-    .carousel-dots {
-        bottom: 10px;
+
+    .category-card:hover .category-icon {
+        transform: scale(1.1) rotate(5deg);
+    }
+
+    .category-title {
+        font-size: 1.5rem;
+        font-weight: 600;
+        margin-bottom: 12px;
+        color: var(--text-primary);
+        font-family: 'Playfair Display', serif;
+    }
+
+    .category-description {
+        color: var(--text-secondary);
+        margin-bottom: 20px;
+        flex-grow: 1;
+        line-height: 1.6;
+    }
+
+    .category-arrow {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: var(--off-white);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--primary-orange);
+        transition: var(--transition-fast);
+    }
+
+    .category-card:hover .category-arrow {
+        background: var(--primary-orange);
+        color: white;
+        transform: translateX(4px);
+    }
+
+    /* Featured Products */
+    .featured-products {
+        padding: 120px 0;
+        background: var(--cream);
+    }
+
+    .product-card {
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+        transition: var(--transition-smooth);
+        border: 1px solid var(--border-color);
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .product-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 16px 48px rgba(0, 0, 0, 0.12);
+    }
+
+    .product-image {
+        position: relative;
+        height: 280px;
+        overflow: hidden;
+        background: var(--off-white);
+    }
+
+    .product-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .product-card:hover .product-image img {
+        transform: scale(1.08);
+    }
+
+    .product-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(26, 26, 26, 0.7);
+        backdrop-filter: blur(4px);
+        opacity: 0;
+        transition: opacity 0.4s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .product-card:hover .product-overlay {
+        opacity: 1;
+    }
+
+    .product-view-btn {
+        background: white;
+        color: var(--text-primary);
+        padding: 14px 28px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 14px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        transition: var(--transition-fast);
+        transform: translateY(10px);
+    }
+
+    .product-card:hover .product-view-btn {
+        transform: translateY(0);
+    }
+
+    .product-view-btn:hover {
+        background: var(--primary-orange);
+        color: white;
+        transform: scale(1.05);
+    }
+
+    .featured-badge {
+        position: absolute;
+        top: 16px;
+        right: 16px;
+        background: var(--primary-orange);
+        color: white;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 16px;
+        box-shadow: 0 4px 16px rgba(230, 126, 80, 0.4);
+    }
+
+    .product-info {
+        padding: 28px;
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .product-category {
+        font-size: 12px;
+        font-weight: 600;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: var(--primary-orange);
+        margin-bottom: 12px;
+    }
+
+    .product-title {
+        font-size: 1.25rem;
+        font-weight: 600;
+        margin-bottom: 12px;
+        color: var(--text-primary);
+        font-family: 'Playfair Display', serif;
+        line-height: 1.3;
+    }
+
+    .product-meta {
+        margin-bottom: 16px;
+        flex-grow: 1;
+    }
+
+    .location {
+        font-size: 14px;
+        color: var(--text-secondary);
+        display: flex;
+        align-items: center;
         gap: 6px;
     }
-    
-    .dot {
-        width: 8px;
-        height: 8px;
-    }
-}
 
-/* Added extra small screen support */
-@media (max-width: 400px) {
-    .carousel-container {
-        height: 300px;
-    }
-    
-    .slide-text h2 {
-        font-size: 1.2rem;
-    }
-    
-    .slide-text p {
-        font-size: 0.75rem;
-        -webkit-line-clamp: 1; /* Single line for very small screens */
-    }
-    
-    .slide-features {
+    .product-price {
+        display: flex;
+        align-items: baseline;
         gap: 4px;
+        padding-top: 16px;
+        border-top: 1px solid var(--border-color);
     }
-    
-    .slide-features span {
-        font-size: 0.65rem;
-        padding: 2px 4px;
-    }
-}
 
-/* Added touch-friendly interactions */
-@media (hover: none) and (pointer: coarse) {
-    .carousel-nav {
-        background: rgba(255,255,255,0.25);
-        border-color: rgba(255,255,255,0.4);
+    .price {
+        font-size: 1.75rem;
+        font-weight: 700;
+        color: var(--text-primary);
+        font-family: 'Playfair Display', serif;
     }
-    
-    .dot {
-        width: 14px;
-        height: 14px;
+
+    .currency {
+        font-size: 1rem;
+        font-weight: 600;
+        color: var(--text-secondary);
     }
-    
-    .slide-features span {
-        padding: 6px 10px;
+
+    /* Stats Section */
+    .stats-section {
+        padding: 100px 0;
+        background: linear-gradient(135deg, var(--primary-orange), var(--accent-terracotta));
+        color: white;
+        position: relative;
+        overflow: hidden;
     }
-}
+
+    .stats-section::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        right: -10%;
+        width: 500px;
+        height: 500px;
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 50%;
+    }
+
+    .stats-section::after {
+        content: '';
+        position: absolute;
+        bottom: -50%;
+        left: -10%;
+        width: 600px;
+        height: 600px;
+        background: rgba(0, 0, 0, 0.05);
+        border-radius: 50%;
+    }
+
+    .stat-item {
+        padding: 32px 16px;
+        text-align: center;
+        position: relative;
+        z-index: 1;
+    }
+
+    .stat-icon {
+        font-size: 3.5rem;
+        color: white;
+        margin-bottom: 20px;
+        opacity: 0.9;
+    }
+
+    .stat-number {
+        font-size: 4rem;
+        font-weight: 700;
+        margin-bottom: 12px;
+        font-family: 'Playfair Display', serif;
+    }
+
+    .stat-label {
+        font-size: 1.1rem;
+        opacity: 0.95;
+        font-weight: 500;
+    }
+
+    /* Newsletter Section */
+    .newsletter-section {
+        padding: 100px 0;
+        background: var(--charcoal);
+        color: white;
+    }
+
+    .newsletter-content {
+        background: linear-gradient(135deg, var(--dark-gray), var(--charcoal));
+        border-radius: 32px;
+        padding: 80px 60px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .newsletter-title {
+        font-size: 3rem;
+        font-weight: 700;
+        margin-bottom: 16px;
+        font-family: 'Playfair Display', serif;
+        line-height: 1.2;
+    }
+
+    .newsletter-subtitle {
+        font-size: 1.1rem;
+        opacity: 0.9;
+        line-height: 1.7;
+    }
+
+    .newsletter-form .form-group {
+        position: relative;
+        display: flex;
+        gap: 12px;
+    }
+
+    .newsletter-form .form-control {
+        flex: 1;
+        height: 64px;
+        border-radius: 50px;
+        border: 2px solid rgba(255, 255, 255, 0.2);
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(10px);
+        padding: 0 28px;
+        font-size: 16px;
+        color: white;
+        transition: var(--transition-fast);
+    }
+
+    .newsletter-form .form-control::placeholder {
+        color: rgba(255, 255, 255, 0.5);
+    }
+
+    .newsletter-form .form-control:focus {
+        outline: none;
+        border-color: var(--primary-orange);
+        background: rgba(255, 255, 255, 0.08);
+    }
+
+    .newsletter-form .btn-submit {
+        height: 64px;
+        padding: 0 36px;
+        background: var(--primary-orange);
+        color: white;
+        border: none;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 15px;
+        letter-spacing: 0.3px;
+        transition: var(--transition-fast);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        cursor: pointer;
+        box-shadow: 0 8px 24px rgba(230, 126, 80, 0.4);
+    }
+
+    .newsletter-form .btn-submit:hover {
+        background: var(--primary-orange-dark);
+        transform: translateY(-2px);
+        box-shadow: 0 12px 32px rgba(230, 126, 80, 0.5);
+    }
+
+    /* Responsive Design */
+    @media (max-width: 992px) {
+        .slide-title {
+            font-size: 3.5rem;
+        }
+        
+        .section-title {
+            font-size: 2.8rem;
+        }
+        
+        .newsletter-title {
+            font-size: 2.5rem;
+        }
+        
+        .newsletter-content {
+            padding: 60px 40px;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .slide-title {
+            font-size: 2.8rem;
+        }
+        
+        .slide-description {
+            font-size: 1rem;
+        }
+        
+        .showcase-nav {
+            width: 48px;
+            height: 48px;
+        }
+        
+        .showcase-nav.prev {
+            left: 20px;
+        }
+        
+        .showcase-nav.next {
+            right: 20px;
+        }
+        
+        .section-title {
+            font-size: 2.2rem;
+        }
+        
+        .stat-number {
+            font-size: 3rem;
+        }
+        
+        .newsletter-title {
+            font-size: 2rem;
+        }
+        
+        .newsletter-content {
+            padding: 40px 24px;
+            border-radius: 24px;
+        }
+        
+        .newsletter-form .form-group {
+            flex-direction: column;
+        }
+        
+        .newsletter-form .btn-submit {
+            width: 100%;
+            justify-content: center;
+        }
+    }
+
+    @media (max-width: 576px) {
+        .slide-title {
+            font-size: 2.2rem;
+        }
+        
+        .category-card {
+            padding: 36px 24px;
+        }
+        
+        .category-icon {
+            width: 70px;
+            height: 70px;
+            font-size: 1.8rem;
+        }
+        
+        .scroll-down {
+            right: 20px;
+            bottom: 30px;
+        }
+    }
 </style>
 
 <script>
-let currentSlideIndex = 0;
-const slides = document.querySelectorAll('.carousel-slide');
-const dots = document.querySelectorAll('.dot');
-let autoSlideInterval;
+    // Showcase Slider - Enhanced
+    let currentSlideIndex = 0;
+    const slides = document.querySelectorAll('.showcase-slide');
+    const indicators = document.querySelectorAll('.indicator');
+    const totalSlides = slides.length;
+    let autoSlideInterval;
 
-function showSlide(index) {
-    slides.forEach((slide, i) => {
-        slide.classList.remove('active', 'prev');
-        if (i === index) {
-            slide.classList.add('active');
-        } else if (i < index) {
-            slide.classList.add('prev');
-        }
-    });
-    
-    dots.forEach((dot, i) => {
-        dot.classList.toggle('active', i === index);
-    });
-}
-
-function changeSlide(direction) {
-    currentSlideIndex += direction;
-    if (currentSlideIndex >= slides.length) {
-        currentSlideIndex = 0;
-    } else if (currentSlideIndex < 0) {
-        currentSlideIndex = slides.length - 1;
+    function showSlide(n) {
+        slides.forEach(slide => slide.classList.remove('active'));
+        indicators.forEach(indicator => indicator.classList.remove('active'));
+        
+        currentSlideIndex = (n + totalSlides) % totalSlides;
+        
+        slides[currentSlideIndex].classList.add('active');
+        indicators[currentSlideIndex].classList.add('active');
     }
-    showSlide(currentSlideIndex);
-}
 
-function currentSlide(index) {
-    currentSlideIndex = index - 1;
-    showSlide(currentSlideIndex);
-}
+    function changeSlide(n) {
+        showSlide(currentSlideIndex + n);
+        resetAutoSlide();
+    }
 
-function startAutoSlide() {
-    autoSlideInterval = setInterval(() => {
-        changeSlide(1);
-    }, 5000);
-}
+    function currentSlide(n) {
+        showSlide(n);
+        resetAutoSlide();
+    }
 
-function stopAutoSlide() {
-    clearInterval(autoSlideInterval);
-}
+    function resetAutoSlide() {
+        clearInterval(autoSlideInterval);
+        startAutoSlide();
+    }
 
-// Initialize carousel
-document.addEventListener('DOMContentLoaded', function() {
-    showSlide(0);
+    function startAutoSlide() {
+        autoSlideInterval = setInterval(() => {
+            changeSlide(1);
+        }, 6000);
+    }
+
+    // Start auto slide
     startAutoSlide();
-    
-    // Pause auto-slide on hover
-    const carousel = document.querySelector('.promotional-carousel');
-    if (carousel) {
-        carousel.addEventListener('mouseenter', stopAutoSlide);
-        carousel.addEventListener('mouseleave', startAutoSlide);
+
+    // Pause on hover
+    document.querySelector('.fullpage-showcase').addEventListener('mouseenter', () => {
+        clearInterval(autoSlideInterval);
+    });
+
+    document.querySelector('.fullpage-showcase').addEventListener('mouseleave', () => {
+        startAutoSlide();
+    });
+
+    // Stats Counter Animation
+    function animateStats() {
+        const statNumbers = document.querySelectorAll('.stat-number');
+        
+        statNumbers.forEach(stat => {
+            const target = parseInt(stat.getAttribute('data-count'));
+            const duration = 2500;
+            const step = target / (duration / 16);
+            let current = 0;
+            
+            const timer = setInterval(() => {
+                current += step;
+                if (current >= target) {
+                    stat.textContent = target.toLocaleString();
+                    clearInterval(timer);
+                } else {
+                    stat.textContent = Math.floor(current).toLocaleString();
+                }
+            }, 16);
+        });
     }
-});
+
+    // Intersection Observer for stats animation
+    const statsSection = document.querySelector('.stats-section');
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                animateStats();
+                observer.unobserve(entry.target);
+            }
+        });
+    }, { threshold: 0.5 });
+
+    if (statsSection) {
+        observer.observe(statsSection);
+    }
+
+    // Newsletter Form Submission
+    document.querySelector('.newsletter-form')?.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const email = this.querySelector('input[type="email"]').value;
+        
+        const btn = this.querySelector('.btn-submit');
+        const originalHTML = btn.innerHTML;
+        
+        btn.innerHTML = '<span class="loading"></span> <span>Souscription...</span>';
+        btn.disabled = true;
+        
+        setTimeout(() => {
+            btn.innerHTML = '<i class="fas fa-check me-2"></i> <span>Inscrit!</span>';
+            setTimeout(() => {
+                btn.innerHTML = originalHTML;
+                btn.disabled = false;
+                this.reset();
+            }, 2000);
+        }, 1500);
+    });
+
+    // Smooth scroll for all anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
 </script>
 @endsection

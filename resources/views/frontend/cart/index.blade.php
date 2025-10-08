@@ -125,7 +125,7 @@
             </div>
             <h3 class="mb-3">Votre panier est vide</h3>
             <p class="text-muted mb-4">Parcourez nos catégories pour découvrir nos produits</p>
-            <a href="{{ route('products') }}" class="btn btn-orange btn-lg">
+            <a href="{{ route('home') }}" class="btn btn-orange btn-lg">
                 <i class="fas fa-store me-2"></i>Découvrir les produits
             </a>
         </div>
